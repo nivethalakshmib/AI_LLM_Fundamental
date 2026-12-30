@@ -267,4 +267,4 @@ A **56-second simulated walkthrough video** was created as a supplementary examp
 4. Request review, address feedback, and merge **after approval**.
 5. Copy the actual repository and merged PR URLs into the submission form.
 6. Present the demo to the trainer and attach an actual screen recording if required.
-**Submission status:** Repository URL **not provided**; merged PR URL **not provided**; trainer presentation **not confirmed**; actual desktop screen recording **not captured**. Do not invent these links or claim these steps are complete.
+**Submission status:** Repository URL ****; claim these steps are complete.
