@@ -1,2 +1,0 @@
-Jane Doe
-Backend engineer with 4 years of experience in Python, FastAPI, REST APIs and Docker. Built and deployed API services.
