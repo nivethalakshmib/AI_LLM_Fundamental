@@ -1,0 +1,25 @@
+{
+  "evaluation_type": "deterministic_mock_example_not_live_gemini",
+  "resumes": 8,
+  "baseline": {
+    "precision": 0.8889,
+    "recall": 0.8,
+    "exact_match_accuracy": 0.0,
+    "average_score": 80.0,
+    "tp": 32,
+    "fp": 4,
+    "fn": 8
+  },
+  "improved": {
+    "precision": 0.9744,
+    "recall": 0.95,
+    "exact_match_accuracy": 0.625,
+    "average_score": 95.0,
+    "tp": 38,
+    "fp": 1,
+    "fn": 2
+  },
+  "average_score_difference_points": 15.0,
+  "precision_improvement_points": 8.55,
+  "recall_improvement_points": 15.0
+}

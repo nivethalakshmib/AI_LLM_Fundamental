@@ -1,0 +1,10 @@
+[
+{"id":"R01","name":"Asha Rao","expected_skills":["python","fastapi","sql","docker","git"]},
+{"id":"R02","name":"Ben Thomas","expected_skills":["python","pandas","numpy","sql","git"]},
+{"id":"R03","name":"Charu Menon","expected_skills":["java","sql","docker","aws","linux"]},
+{"id":"R04","name":"Dev Shah","expected_skills":["react","java","git","mongodb","docker"]},
+{"id":"R05","name":"Esha Iyer","expected_skills":["python","tensorflow","numpy","pandas","linux"]},
+{"id":"R06","name":"Farhan Ali","expected_skills":["python","scikit-learn","pandas","pytest","git"]},
+{"id":"R07","name":"Gita Nair","expected_skills":["azure","docker","linux","sql","python"]},
+{"id":"R08","name":"Hari Das","expected_skills":["fastapi","python","pytest","mongodb","aws"]}
+]
