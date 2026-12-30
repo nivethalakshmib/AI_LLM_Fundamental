@@ -1,4 +1,0 @@
-Asha Rao
-Software Developer
-Skills: Python, FastAPI, SQL.
-Projects: Built a FastAPI inventory service using Python and SQL.
