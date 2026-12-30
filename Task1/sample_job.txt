@@ -1,0 +1,1 @@
+Backend engineer with Python, FastAPI, REST APIs, Docker, Kubernetes and AWS Lambda.
